@@ -36,7 +36,7 @@ require_once '../layout/_top.php';
 
 <section class="section">
     <div class="section-header d-flex justify-content-between">
-        <h1>Detail Berita</h1>
+        <h1>Detail Berita Test</h1>
         <div>
             <a href="./edit.php?id=<?= $id ?>" class="btn btn-info mr-1">Edit</a>
             <a href="./index.php" class="btn btn-light">Kembali</a>
